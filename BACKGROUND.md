@@ -2,7 +2,7 @@
 
   Apprentice Geisha
 
-- Game World:
+##**Game World**:
 
 Player Information 
 
