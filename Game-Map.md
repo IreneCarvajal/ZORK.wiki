@@ -1,3 +1,3 @@
-![](http://s27.postimg.org/410eca64j/mapa_zork.jpg)
+![](http://s12.postimg.org/bilto7tz1/mapa_zork.jpg)
 
 Red Point: enemies or npc's
