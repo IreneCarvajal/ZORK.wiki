@@ -6,7 +6,7 @@
 
 - **Player Information** 
 
-The story in this fictional world partly as a starting point in 1400 a growing Feudal Japan.
+The story in this fictional world partly as a starting point in 1600 a growing Feudal Japan.
 Saiko, the humblest village in the region where our protagonist. Eiko , a seventeen- year-old
 who is summoned before the emperor to get the highest title that can aspire to become
 Geisha. Once started the journey to the capital was a loud roar throughout the area where he
