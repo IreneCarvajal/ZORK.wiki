@@ -4,7 +4,7 @@
 
 ##**Game World**:
 
-Player Information 
+- **Player Information** 
 
 The story in this fictional world partly as a starting point in 1400 a growing Feudal Japan.
 Saiko, the humblest village in the region where our protagonist. Eiko , a seventeen- year-old
